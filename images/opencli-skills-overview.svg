@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+<rect width="1200" height="600" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#222">OpenCLI Skills 分工</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" text-anchor="middle">
+<rect x="430" y="115" width="340" height="90" rx="12" fill="#eaf3ff" stroke="#3675b9" stroke-width="2"/><text x="600" y="170" font-size="25" fill="#222">AI Agent（如 Cursor）</text>
+<path d="M600 205V265M190 265H1010M190 265V315M463 265V315M737 265V315M1010 265V315" stroke="#7a8792" stroke-width="2.5" fill="none"/>
+<g fill="#f5f7fa" stroke="#52606d" stroke-width="2">
+<rect x="70" y="315" width="240" height="150" rx="12"/><rect x="343" y="315" width="240" height="150" rx="12"/><rect x="617" y="315" width="240" height="150" rx="12"/><rect x="890" y="315" width="240" height="150" rx="12"/>
+</g>
+<g fill="#222"><text x="190" y="365" font-size="22">opencli-browser</text><text x="463" y="365" font-size="22">opencli-usage</text><text x="737" y="365" font-size="22">adapter-author</text><text x="1010" y="365" font-size="22">opencli-autofix</text></g>
+<g fill="#555" font-size="17"><text x="190" y="405">操作网页</text><text x="463" y="405">查询命令用法</text><text x="737" y="405">开发站点适配器</text><text x="1010" y="405">修复适配器</text></g>
+<text x="600" y="535" font-size="18" fill="#666">Skills 提供任务指引；具体浏览器操作由 OpenCLI 命令执行</text>
+</g></svg>
