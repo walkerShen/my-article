@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<text x="600" y="72" text-anchor="middle" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="34" font-weight="700" fill="#172033">使用 Chrome DevTools MCP 辅助测试</text>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" text-anchor="middle">
+<rect x="420" y="120" width="360" height="78" rx="14" fill="#e0e7ff" stroke="#818cf8" stroke-width="2"/><text x="600" y="168" font-size="24" font-weight="700" fill="#312e81">输入测试目标</text>
+<path d="M600 198 V240" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+<rect x="420" y="250" width="360" height="78" rx="14" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/><text x="600" y="298" font-size="24" font-weight="700" fill="#1e3a8a">AI 调用 MCP 工具</text>
+<path d="M600 328 V370" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+<rect x="420" y="380" width="360" height="78" rx="14" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/><text x="600" y="428" font-size="24" font-weight="700" fill="#14532d">浏览器执行操作 / 采集数据</text>
+<path d="M600 458 V500" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+<rect x="420" y="510" width="360" height="78" rx="14" fill="#ffedd5" stroke="#fb923c" stroke-width="2"/><text x="600" y="558" font-size="24" font-weight="700" fill="#7c2d12">AI 分析执行结果</text>
+<path d="M600 588 V630" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+<rect x="420" y="640" width="360" height="78" rx="14" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/><text x="600" y="688" font-size="24" font-weight="700" fill="#334155">输出问题线索与分析结论</text>
+<rect x="60" y="382" width="260" height="120" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="190" y="428" font-size="22" font-weight="700" fill="#334155">页面功能检查</text><text x="190" y="466" font-size="18" fill="#64748b">交互、元素、页面状态</text>
+<rect x="880" y="382" width="260" height="120" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="1010" y="428" font-size="22" font-weight="700" fill="#334155">问题定位</text><text x="1010" y="466" font-size="18" fill="#64748b">请求、日志、性能数据</text>
+<path d="M420 419 H330" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/><path d="M780 419 H870" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#a)"/>
+</g></svg>
