@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#222">一次网页自动化操作是怎样完成的</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" text-anchor="middle">
+<rect x="65" y="180" width="220" height="135" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="175" y="232" font-size="23" fill="#222">打开网页</text><text x="175" y="272" font-size="17" fill="#555">open URL</text>
+<rect x="345" y="180" width="220" height="135" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="455" y="232" font-size="23" fill="#222">读取页面</text><text x="455" y="272" font-size="17" fill="#555">state / extract</text>
+<rect x="625" y="180" width="220" height="135" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="735" y="232" font-size="23" fill="#222">执行操作</text><text x="735" y="272" font-size="17" fill="#555">click / fill / keys</text>
+<rect x="905" y="180" width="220" height="135" rx="12" fill="#eaf3ff" stroke="#3675b9" stroke-width="2"/><text x="1015" y="232" font-size="23" fill="#222">再次检查</text><text x="1015" y="272" font-size="17" fill="#555">state / extract</text>
+<g stroke="#52606d" stroke-width="3" fill="none"><path d="M285 248H345"/><path d="M330 236L345 248L330 260"/><path d="M565 248H625"/><path d="M610 236L625 248L610 260"/><path d="M845 248H905"/><path d="M890 236L905 248L890 260"/></g>
+<path d="M1015 315V390H455V315" stroke="#8a969f" stroke-width="2.5" stroke-dasharray="8 7" fill="none"/><path d="M467 330L455 315L443 330" stroke="#8a969f" stroke-width="2.5" fill="none"/>
+<text x="735" y="445" font-size="20" fill="#555">根据页面变化继续操作，直到达到预期结果</text>
+</g></svg>
