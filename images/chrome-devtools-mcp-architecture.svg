@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="680" fill="#f8fafc"/>
+<text x="600" y="76" text-anchor="middle" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="34" font-weight="700" fill="#172033">Chrome DevTools MCP 工作原理</text>
+<text x="600" y="112" text-anchor="middle" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="18" fill="#64748b">让 AI 通过 MCP 调用 Chrome 与 DevTools 能力</text>
+<g font-family="Arial,'Microsoft YaHei',sans-serif" text-anchor="middle">
+<rect x="70" y="255" width="230" height="130" rx="16" fill="#e0e7ff" stroke="#818cf8" stroke-width="2"/><text x="185" y="309" font-size="26" font-weight="700" fill="#312e81">用户</text><text x="185" y="346" font-size="18" fill="#4338ca">提出测试 / 调试任务</text>
+<rect x="365" y="255" width="230" height="130" rx="16" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/><text x="480" y="309" font-size="26" font-weight="700" fill="#1e3a8a">AI 客户端</text><text x="480" y="346" font-size="18" fill="#1d4ed8">Cursor / Claude Code</text>
+<rect x="660" y="255" width="230" height="130" rx="16" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/><text x="775" y="309" font-size="26" font-weight="700" fill="#14532d">Chrome DevTools MCP</text><text x="775" y="346" font-size="18" fill="#166534">接收并执行工具调用</text>
+<rect x="955" y="255" width="175" height="130" rx="16" fill="#ffedd5" stroke="#fb923c" stroke-width="2"/><text x="1042" y="309" font-size="26" font-weight="700" fill="#7c2d12">Chrome</text><text x="1042" y="346" font-size="18" fill="#9a3412">被控浏览器</text>
+<g stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M300 320 H355"/><path d="M595 320 H650"/><path d="M890 320 H945"/></g>
+<rect x="240" y="490" width="720" height="112" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="600" y="532" font-size="22" font-weight="700" fill="#172033">可调用的浏览器能力</text>
+<text x="600" y="570" font-size="19" fill="#475569">页面操作 · DOM / 截图 · 网络请求 · Console 日志 · 性能分析</text>
+<path d="M1042 385 V445 H600 V480" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+</g></svg>
