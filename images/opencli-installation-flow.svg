@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#222">OpenCLI 安装与检查流程</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="22" text-anchor="middle">
+<rect x="70" y="170" width="220" height="130" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="180" y="220" fill="#222">准备 Node.js</text><text x="180" y="258" fill="#555" font-size="17">版本 ≥ 20.18.1</text>
+<path d="M290 235H365" stroke="#52606d" stroke-width="3"/><path d="M352 224L365 235L352 246" fill="none" stroke="#52606d" stroke-width="3"/>
+<rect x="365" y="170" width="220" height="130" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="475" y="220" fill="#222">安装 OpenCLI</text><text x="475" y="258" fill="#555" font-size="17">npm 全局安装</text>
+<path d="M585 235H660" stroke="#52606d" stroke-width="3"/><path d="M647 224L660 235L647 246" fill="none" stroke="#52606d" stroke-width="3"/>
+<rect x="660" y="170" width="220" height="130" rx="12" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/><text x="770" y="220" fill="#222">安装扩展</text><text x="770" y="258" fill="#555" font-size="17">Chrome Browser Bridge</text>
+<path d="M880 235H955" stroke="#52606d" stroke-width="3"/><path d="M942 224L955 235L942 246" fill="none" stroke="#52606d" stroke-width="3"/>
+<rect x="955" y="170" width="180" height="130" rx="12" fill="#eaf3ff" stroke="#3675b9" stroke-width="2"/><text x="1045" y="220" fill="#222">运行检查</text><text x="1045" y="258" fill="#555" font-size="17">opencli doctor</text>
+<text x="600" y="410" fill="#555" font-size="19">检查通过后，即可使用内置站点命令，或连接 Chrome 操作网页</text>
+</g></svg>
