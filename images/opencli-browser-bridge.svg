@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+<rect width="1200" height="620" fill="#fff"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,'Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#222">OpenCLI 如何连接 Chrome</text>
+<g font-family="Arial,'Noto Sans CJK SC',sans-serif" text-anchor="middle">
+<rect x="70" y="190" width="250" height="170" rx="14" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/>
+<text x="195" y="245" font-size="24" fill="#222">AI Agent / CLI</text><text x="195" y="290" font-size="18" fill="#555">发起浏览器操作指令</text>
+<rect x="475" y="190" width="250" height="170" rx="14" fill="#f5f7fa" stroke="#52606d" stroke-width="2"/>
+<text x="600" y="245" font-size="24" fill="#222">Browser Bridge</text><text x="600" y="290" font-size="18" fill="#555">Chrome 扩展 + 本地守护进程</text>
+<rect x="880" y="190" width="250" height="170" rx="14" fill="#eaf3ff" stroke="#3675b9" stroke-width="2"/>
+<text x="1005" y="245" font-size="24" fill="#222">Chrome 浏览器</text><text x="1005" y="290" font-size="18" fill="#555">复用已登录的页面会话</text>
+<g stroke="#52606d" stroke-width="3" fill="none"><path d="M320 275H475"/><path d="M460 263L475 275L460 287"/><path d="M725 275H880"/><path d="M865 263L880 275L865 287"/></g>
+<path d="M1005 360V455H195V360" stroke="#8a969f" stroke-width="2.5" stroke-dasharray="8 7" fill="none"/>
+<path d="M207 375L195 360L183 375" stroke="#8a969f" stroke-width="2.5" fill="none"/>
+<text x="600" y="500" font-size="20" fill="#555">页面状态、提取内容和操作结果返回给 Agent</text>
+<text x="600" y="555" font-size="17" fill="#777">账号登录态保留在本地 Chrome 中，使用前请确认页面和账号权限</text>
+</g></svg>
