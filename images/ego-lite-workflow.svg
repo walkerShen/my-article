@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#f4f8ff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf3ff"/><stop offset="1" stop-color="#dceaff"/></linearGradient>
+ <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8fbf5"/><stop offset="1" stop-color="#d5f5eb"/></linearGradient>
+ <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4e6"/><stop offset="1" stop-color="#ffebd5"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#28466e" flood-opacity=".10"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#6b91c5"/></marker>
+ <style>
+ .h{font:700 42px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#17365e}
+ .t{font:700 27px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#19385f}
+ .s{font:400 20px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#526985}
+ .n{font:700 20px sans-serif;fill:white}
+ .card{stroke:#d7e5f7;stroke-width:2}
+ </style>
+</defs>
+<rect width="1600" height="980" rx="28" fill="url(#bg)"/>
+<circle cx="100" cy="90" r="70" fill="#eaf2ff" opacity=".7"/><circle cx="1490" cy="850" r="110" fill="#e5f7f2" opacity=".65"/>
+<rect x="400" y="55" width="800" height="90" rx="45" fill="url(#blue)"/>
+<text x="800" y="113" text-anchor="middle" class="h">ego-lite 工作流程</text>
+<g filter="url(#shadow)">
+ <rect x="55" y="245" width="265" height="280" rx="24" fill="#fff" class="card"/>
+ <rect x="365" y="245" width="265" height="280" rx="24" fill="#fff" class="card"/>
+ <rect x="675" y="245" width="265" height="280" rx="24" fill="#fff" class="card"/>
+ <rect x="985" y="245" width="265" height="280" rx="24" fill="#fff" class="card"/>
+ <rect x="1295" y="245" width="250" height="280" rx="24" fill="#fff" class="card"/>
+</g>
+<g><circle cx="187" cy="230" r="24" fill="#4c91ee"/><circle cx="497" cy="230" r="24" fill="#4c91ee"/><circle cx="807" cy="230" r="24" fill="#32b89a"/><circle cx="1117" cy="230" r="24" fill="#eaa85e"/><circle cx="1420" cy="230" r="24" fill="#4c91ee"/>
+<text x="187" y="238" text-anchor="middle" class="n">1</text><text x="497" y="238" text-anchor="middle" class="n">2</text><text x="807" y="238" text-anchor="middle" class="n">3</text><text x="1117" y="238" text-anchor="middle" class="n">4</text><text x="1420" y="238" text-anchor="middle" class="n">5</text></g>
+<rect x="142" y="300" width="90" height="85" rx="12" fill="#eaf3ff" stroke="#a8cafa" stroke-width="3"/><path d="M160 322h54M160 343h54M160 364h35" stroke="#6da5ef" stroke-width="7" stroke-linecap="round"/><circle cx="234" cy="380" r="20" fill="#4c91ee"/><path d="M228 370l11 10-11 10" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="445" y="315" width="105" height="75" rx="24" fill="#e8efff" stroke="#9cb9ee" stroke-width="3"/><rect x="463" y="332" width="69" height="43" rx="15" fill="#244b7d"/><circle cx="483" cy="353" r="6" fill="#fff"/><circle cx="511" cy="353" r="6" fill="#fff"/><path d="M497 314v-15m0 0h18" stroke="#4c91ee" stroke-width="5" stroke-linecap="round"/><circle cx="518" cy="299" r="7" fill="#4c91ee"/><path d="M438 340h-10v25h10m119-25h10v25h-10" stroke="#78a5eb" stroke-width="7" stroke-linecap="round"/>
+<path d="M748 333h40c-2-19 26-20 25 0h28v32h-20c-1 19-27 19-27 0h-46z" fill="#5b9bf0"/><path d="M808 365h35v-18c20 2 20-26 0-26v-15h-35v18c-19 0-20 26 0 26z" fill="#42c3a4"/>
+<rect x="1045" y="300" width="145" height="92" rx="12" fill="#eef5ff" stroke="#9fc4f3" stroke-width="3"/><path d="M1045 321h145" stroke="#9fc4f3" stroke-width="3"/><circle cx="1062" cy="311" r="5" fill="#f28c83"/><circle cx="1079" cy="311" r="5" fill="#f4c45e"/><circle cx="1096" cy="311" r="5" fill="#55c6a5"/><circle cx="1117" cy="355" r="25" fill="none" stroke="#4c91ee" stroke-width="4"/><path d="M1092 355h50m-25-25c-12 13-12 37 0 50m0-50c12 13 12 37 0 50" stroke="#4c91ee" stroke-width="3" fill="none"/>
+<rect x="1360" y="305" width="120" height="85" rx="10" fill="#eef5ff" stroke="#a8cafa" stroke-width="3"/><path d="M1360 326h120" stroke="#a8cafa" stroke-width="3"/><circle cx="1375" cy="316" r="4" fill="#f28c83"/><circle cx="1388" cy="316" r="4" fill="#f4c45e"/><path d="M1375 344h36v30h-36z" fill="#b8d5fa"/><path d="M1418 348h45m-45 15h35m-35 15h27" stroke="#9bb5d4" stroke-width="5" stroke-linecap="round"/>
+<g text-anchor="middle"><text x="187" y="430" class="t">用户提出任务</text><text x="187" y="472" class="s">描述页面操作目标</text>
+<text x="497" y="430" class="t">AI Agent</text><text x="497" y="472" class="s">Codex / Claude Code</text>
+<text x="807" y="430" class="t">ego-browser Skill</text><text x="807" y="472" class="s">解析任务 · 调用浏览器能力</text>
+<text x="1117" y="430" class="t">ego(lite) 独立浏览器</text><text x="1117" y="472" class="s">独立 Space · 复用登录态</text>
+<text x="1420" y="430" class="t">目标网站</text><text x="1420" y="472" class="s">页面读取 · 点击 · 输入 · 核对</text></g>
+<path d="M323 385h35m-12-12 12 12-12 12M633 385h35m-12-12 12 12-12 12M943 385h35m-12-12 12 12-12 12M1253 385h35m-12-12 12 12-12 12" fill="none" stroke="#6b91c5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#shadow)"><rect x="1015" y="625" width="285" height="135" rx="22" fill="url(#mint)" stroke="#9de2d1" stroke-width="2"/></g>
+<rect x="1050" y="655" width="58" height="45" rx="8" fill="#fff" stroke="#6fcdb3" stroke-width="2"/><path d="M1050 668h58" stroke="#6fcdb3" stroke-width="2"/><circle cx="1060" cy="661" r="3" fill="#f28c83"/><circle cx="1070" cy="661" r="3" fill="#f4c45e"/><path d="M1080 680l9 9 17-20" stroke="#2bb78e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1170" y="685" text-anchor="middle" class="t">已有浏览器</text><text x="1170" y="723" text-anchor="middle" class="s">导入 Cookie / 会话等数据</text>
+<path d="M1117 620v-80" stroke="#39b99a" stroke-width="5" marker-end="url(#arrow)" fill="none"/><rect x="1150" y="555" width="125" height="36" rx="18" fill="#ddf7ef"/><text x="1212" y="580" text-anchor="middle" class="s" fill="#278f78">首次导入</text>
+<rect x="390" y="825" width="820" height="90" rx="45" fill="url(#blue)" stroke="#b8d4fb" stroke-width="3"/>
+<circle cx="455" cy="870" r="22" fill="#35bd91"/><path d="M444 870l8 8 15-18" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="820" y="882" text-anchor="middle" class="h" style="font-size:32px">页面操作结果  →  Agent 汇总反馈</text>
+<path d="M1420 530v325q0 45-45 45h-155" fill="none" stroke="#6b91c5" stroke-width="5" marker-end="url(#arrow)"/>
+<path d="M390 870H165q-45 0-45-45V550" fill="none" stroke="#6b91c5" stroke-width="5" marker-end="url(#arrow)"/>
+</svg>
