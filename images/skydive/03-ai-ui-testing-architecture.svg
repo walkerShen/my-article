@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><style>
+text{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif;fill:#1f2937}.title{font-size:34px;font-weight:700}.sub{font-size:18px;fill:#64748b}.head{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:16px;fill:#64748b}
+.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#eff6ff;stroke:#93c5fd;stroke-width:2}.purple{fill:#f5f3ff;stroke:#c4b5fd;stroke-width:2}.green{fill:#ecfdf5;stroke:#86efac;stroke-width:2}.orange{fill:#fff7ed;stroke:#fdba74;stroke-width:2}
+.arrow{stroke:#64748b;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="#64748b"/></marker></defs>
+<rect width="1200" height="720" fill="#f8fafc"/><text x="60" y="70" class="title">实时交互思路如何融入 AI UI 自动化测试？</text><text x="60" y="108" class="sub">探索、稳定执行、业务校验各司其职，而不是让视觉 Agent 包办一切</text>
+<rect x="70" y="175" width="245" height="145" rx="18" class="blue"/><text x="192" y="225" text-anchor="middle" class="head">AI 视觉探索</text><text x="192" y="265" text-anchor="middle" class="body">理解页面与业务目标</text><text x="192" y="294" text-anchor="middle" class="small">发现路径、记录轨迹</text>
+<path d="M315 247 H390" class="arrow" marker-end="url(#a)"/>
+<rect x="405" y="175" width="245" height="145" rx="18" class="purple"/><text x="527" y="225" text-anchor="middle" class="head">用例与脚本沉淀</text><text x="527" y="265" text-anchor="middle" class="body">整理步骤与数据依赖</text><text x="527" y="294" text-anchor="middle" class="small">生成可维护的测试资产</text>
+<path d="M650 247 H725" class="arrow" marker-end="url(#a)"/>
+<rect x="740" y="175" width="245" height="145" rx="18" class="green"/><text x="862" y="225" text-anchor="middle" class="head">Playwright 回归</text><text x="862" y="265" text-anchor="middle" class="body">稳定定位与重复执行</text><text x="862" y="294" text-anchor="middle" class="small">截图、日志、执行结果</text>
+<path d="M862 320 V390" class="arrow" marker-end="url(#a)"/>
+<rect x="740" y="405" width="245" height="145" rx="18" class="orange"/><text x="862" y="455" text-anchor="middle" class="head">API / 数据校验</text><text x="862" y="495" text-anchor="middle" class="body">验证真实业务结果</text><text x="862" y="524" text-anchor="middle" class="small">不能只看页面提示</text>
+<path d="M740 478 H650" class="arrow" marker-end="url(#a)"/>
+<rect x="405" y="405" width="245" height="145" rx="18" class="card"/><text x="527" y="455" text-anchor="middle" class="head">AI 结果评估</text><text x="527" y="495" text-anchor="middle" class="body">复杂文本与非结构化结果</text><text x="527" y="524" text-anchor="middle" class="small">结合规则与 Judge</text>
+<path d="M405 478 H315" class="arrow" marker-end="url(#a)"/>
+<rect x="70" y="405" width="245" height="145" rx="18" class="blue"/><text x="192" y="455" text-anchor="middle" class="head">测试报告</text><text x="192" y="495" text-anchor="middle" class="body">操作轨迹、断言、缺陷</text><text x="192" y="524" text-anchor="middle" class="small">形成可追溯证据</text>
+<rect x="250" y="610" width="700" height="55" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="600" y="645" text-anchor="middle" class="body">视觉 Agent 适合探索；稳定回归仍需要确定性定位与可验证断言</text></svg>
